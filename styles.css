@@ -1,0 +1,254 @@
+/* css/styles.css */
+/* ============================================= */
+/* تصميم نهائي بسيط وحلو - يطابق الصورة اللي بعتها + كل المتطلبات */
+/* Unified color theme: Navy + Teal */
+/* ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background-color: #f0f4f8;
+}
+
+/* ====================== HEADER & NAV ====================== */
+header {
+    background-color: #2a3d5c;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 80px;
+}
+
+.logo {
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+}
+
+/* إصلاح الـ nav اللي بيظهر كنقاط في الصورة */
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    background-color: #4ecdc4;
+    color: #2a3d5c;
+    transform: scale(1.08);
+}
+
+/* ====================== HERO SECTION ====================== */
+.hero {
+    text-align: center;
+    background: white;
+    padding: 70px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 50px;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: #2a3d5c;
+    margin-bottom: 15px;
+}
+
+.quick-links {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #4ecdc4;
+    color: white;
+    padding: 14px 28px;
+    margin: 8px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.4s ease;
+}
+
+.btn:hover {
+    background-color: #45b8b0;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(78, 205, 196, 0.3);
+}
+
+/* ====================== HOW IT WORKS (Feature Cards) ====================== */
+.features {
+    margin-top: 40px;
+}
+
+.feature-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    width: 320px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ====================== TABLE ====================== */
+.table-container {
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #4ecdc4;
+    color: #2a3d5c;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f0fdfa;
+    transition: background-color 0.3s ease;
+}
+
+/* ====================== FORMS ====================== */
+.course-form,
+.contact-form {
+    max-width: 680px;
+    margin: 0 auto;
+    background: white;
+    padding: 45px;
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #2a3d5c;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    border-color: #4ecdc4;
+    box-shadow: 0 0 0 4px rgba(78, 205, 196, 0.2);
+}
+
+button {
+    background-color: #4ecdc4;
+    color: #2a3d5c;
+    border: none;
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+button:hover {
+    background-color: #45b8b0;
+    transform: scale(1.07);
+}
+
+/* ====================== CONTACT ====================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* ====================== FOOTER ====================== */
+footer {
+    background-color: #2a3d5c;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+}
+
+/* ====================== RESPONSIVE ====================== */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .feature-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}

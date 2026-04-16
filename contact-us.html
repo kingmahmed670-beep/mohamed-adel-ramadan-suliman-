@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course EG - Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER + NAV (same on every page) -->
+    <header>
+        <nav>
+            <div class="logo">
+                Course EG
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="my-courses.html">My Courses</a></li>
+                <li><a href="add-course.html">Add Course</a></li>
+                <li><a href="contact-us.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-content">
+            <h1>Contact Us</h1>
+            <p class="subtitle">Have questions? Just send me a message. I'm a student too so I reply fast!</p>
+            
+            <div class="contact-grid">
+                <!-- Contact info -->
+                <div class="contact-info">
+                    <h3>Get in touch</h3>
+                    <p><strong>Email:</strong> kingmahmed670@gmail.com</p>
+                    <p><strong>Phone:</strong> +20 1142687631</p>
+                    <p><strong>I'm based in Cairo</strong></p>
+                </div>
+                
+                <!-- Simple contact form -->
+                <form action="#" method="post" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER (same on every page) -->
+    <footer>
+        <p>&copy; 2026 Mohamed - Student task</p>
+        <p>Made with simple HTML &amp; CSS only</p>
+    </footer>
+</body>
+</html>
